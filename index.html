@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Static Business</title>
+  <meta name="description" content="Demo page for the Static Business website.">
+  <style>
+    :root { --ink: #17302b; --paper: #f4f7f2; --accent: #e4572e; --line: #c5d1c8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+      background: var(--paper); color: var(--ink);
+      font: 1.125rem/1.6 system-ui, sans-serif;
+    }
+    header, main, footer { width: min(100% - 2.5rem, 60rem); margin-inline: auto; }
+    header { padding: 1.5rem 0; font-weight: 700; border-bottom: 1px solid var(--line); }
+    main { flex: 1; padding: clamp(3rem, 10vw, 7rem) 0; }
+    h1 { margin: 0 0 1.25rem; max-width: 14ch; font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1.05; letter-spacing: -0.03em; }
+    p { max-width: 38rem; margin: 0 0 2rem; }
+    button {
+      padding: 0.8rem 1.4rem; border: 0; border-radius: 0.4rem;
+      background: var(--ink); color: var(--paper); font: inherit; font-weight: 600; cursor: pointer;
+    }
+    button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    #result { min-height: 1.6em; margin-top: 1rem; }
+    footer { padding: 1.5rem 0; border-top: 1px solid var(--line); font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <header>Static Business</header>
+  <main>
+    <h1>Your website is working.</h1>
+    <p>This is a demo page. If you can read it at your GitHub Pages address, hosting is set up and the real content can go here.</p>
+    <button type="button" id="test">Test the button</button>
+    <p id="result" role="status"></p>
+  </main>
+  <footer>Demo page, to be replaced with your business details.</footer>
+  <script>
+    document.getElementById('test').addEventListener('click', function () {
+      document.getElementById('result').textContent = 'JavaScript works too.';
+    });
+  </script>
+</body>
+</html>
