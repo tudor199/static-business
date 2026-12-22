@@ -132,10 +132,17 @@ a { color: inherit; text-underline-offset: 0.18em; }
 .ultima h2 { flex: 1 1 24rem; font-size: 1.5rem; letter-spacing: -0.01em; }
 .ultima-cadru { padding-block: 2rem 1.8rem; border-block: 1px solid var(--linie); }
 
+/* Company */
+.firma { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.firma .fise div { grid-template-columns: 11rem 1fr; }
+.certificat { margin: 0; }
+.certificat img { width: 100%; border: 1px solid var(--linie); }
+.certificat figcaption { margin-top: 0.8rem; font-size: 1rem; color: #42587a; }
+
 /* Map */
 .harta { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(2rem, 4vw, 4rem); align-items: center; }
 .harta p { margin-top: 1.1rem; }
-.harta iframe { width: 100%; height: clamp(22rem, 46vw, 34rem); border: 0; background: var(--nor); }
+.harta iframe { width: 100%; height: clamp(22rem, 46vw, 34rem); border: 0; background: #dfe8f2; }
 
 /* Footer */
 .subsol { padding-block: clamp(3rem, 6vw, 5rem) 2rem; background: var(--noapte); color: #fff; }
@@ -148,7 +155,7 @@ a { color: inherit; text-underline-offset: 0.18em; }
 .juridic { margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid #3c5480; max-width: none; font-size: 1rem; color: #c8d5e8; }
 
 @media (max-width: 60rem) {
-  .statie, .harta, .doua, .ansamblu { grid-template-columns: minmax(0, 1fr); }
+  .statie, .harta, .doua, .ansamblu, .firma { grid-template-columns: minmax(0, 1fr); }
   .ansamblu-text { padding-bottom: 0; }
   .subsol-rand { grid-template-columns: 1fr 1fr; }
   .subsol-rand > :first-child { grid-column: 1 / -1; }
@@ -167,7 +174,7 @@ a { color: inherit; text-underline-offset: 0.18em; }
   .proiecte { grid-template-columns: minmax(0, 1fr); }
   .proiect-olimp img { width: 80%; }
   .stire { grid-template-columns: minmax(0, 1fr); }
-  .fise div { grid-template-columns: 7.2rem 1fr; }
+  .fise div, .firma .fise div { grid-template-columns: 7.2rem 1fr; }
 }
 @media (max-width: 30rem) {
   .subsol-rand { grid-template-columns: 1fr; }
