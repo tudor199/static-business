@@ -1,45 +1,163 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Static Business</title>
-  <meta name="description" content="Demo page for the Static Business website.">
-  <style>
-    :root { --ink: #17302b; --paper: #f4f7f2; --accent: #e4572e; --line: #c5d1c8; }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; min-height: 100vh; display: flex; flex-direction: column;
-      background: var(--paper); color: var(--ink);
-      font: 1.125rem/1.6 system-ui, sans-serif;
-    }
-    header, main, footer { width: min(100% - 2.5rem, 60rem); margin-inline: auto; }
-    header { padding: 1.5rem 0; font-weight: 700; border-bottom: 1px solid var(--line); }
-    main { flex: 1; padding: clamp(3rem, 10vw, 7rem) 0; }
-    h1 { margin: 0 0 1.25rem; max-width: 14ch; font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1.05; letter-spacing: -0.03em; }
-    p { max-width: 38rem; margin: 0 0 2rem; }
-    button {
-      padding: 0.8rem 1.4rem; border: 0; border-radius: 0.4rem;
-      background: var(--ink); color: var(--paper); font: inherit; font-weight: 600; cursor: pointer;
-    }
-    button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-    #result { min-height: 1.6em; margin-top: 1rem; }
-    footer { padding: 1.5rem 0; border-top: 1px solid var(--line); font-size: 0.95rem; }
-  </style>
+  <title>Dia Litoral | Benzinărie în Mangalia, apartamente în Olimp și Saturn</title>
+  <meta name="description" content="Dia Litoral administrează stația SOCAR din Mangalia și dezvoltă apartamente în Olimp și Saturn. Telefon 0241 838 838.">
+  <meta property="og:title" content="Dia Litoral | Benzinărie în Mangalia, apartamente în Olimp și Saturn">
+  <meta property="og:description" content="Dia Litoral administrează stația SOCAR din Mangalia și dezvoltă apartamente în Olimp și Saturn. Telefon 0241 838 838.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:image" content="https://tudor199.github.io/static-business/assets/img/og.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header>Static Business</header>
-  <main>
-    <h1>Your website is working.</h1>
-    <p>This is a demo page. If you can read it at your GitHub Pages address, hosting is set up and the real content can go here.</p>
-    <button type="button" id="test">Test the button</button>
-    <p id="result" role="status"></p>
+  <a class="sari" href="#continut">Sari la conținut</a>
+  <div class="sus ">
+    <header class="antet">
+      <div class="lat">
+        <a class="marca" href="index.html">Dia Litoral</a>
+        <nav aria-label="Meniu principal">
+          <ul class="taburi">
+          <li><a href="index.html" aria-current="page">Acasă</a></li>
+          <li><a href="seven-palms-olimp.html">Seven Palms Olimp</a></li>
+          <li><a href="seven-palms-saturn.html">Seven Palms Saturn</a></li>
+          <li><a href="noutati.html">Noutăți</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="erou">
+      <div class="lat">
+        <h1><span>Benzinărie în Mangalia,</span> <span>apartamente în Olimp și Saturn</span></h1>
+        <p>Dia Litoral este o firmă din Mangalia cu 18 angajați. Administrăm stația SOCAR de pe Bulevardul 1 Decembrie 1918 și dezvoltăm două proiecte de apartamente pe litoral.</p>
+        <div class="butoane">
+          <a class="buton buton-plin" href="#harta">Vezi stația pe hartă</a>
+          <a class="buton" href="tel:+40241838838">Sună la 0241 838 838</a>
+        </div>
+      </div>
+    </div>
+    <picture class="erou-foto-cadru">
+      <source media="(max-width: 48rem)" srcset="assets/img/statie-mobil.webp" width="1080" height="1310">
+      <img src="assets/img/statie.webp" width="1920" height="1130" alt="Stația SOCAR din Mangalia, cu copertina albă și mașini la pompe" fetchpriority="high">
+    </picture>
+  </div>
+  <main id="continut">
+    <div class="bordura" aria-hidden="true"></div>
+
+    <section class="sectiune" id="statia">
+      <div class="lat">
+        <div class="statie">
+          <div class="intro">
+            <h2>Stația din Mangalia</h2>
+            <p>Alimentezi la orice oră, iar cât oprești găsești în același loc cafenea, magazin, spălătorie și vulcanizare. Platoul e destul de mare pentru autocare și camioane.</p>
+          </div>
+          <dl class="fise">
+            <div><dt>Program</dt><dd>Non-stop, 00:00–24:00</dd></div>
+            <div><dt>Carburanți</dt><dd>Nano 95, Nano Diesel, Nano Super Diesel și GPL</dd></div>
+            <div><dt>Pompe</dt><dd>Trei pompe multiprodus, una cu debit mare pentru vehicule comerciale</dd></div>
+            <div><dt>Copertină</dt><dd>Înălțime maximă 4,50 m</dd></div>
+            <div><dt>Parcare</dt><dd>Autoturisme, microbuze și camioane</dd></div>
+            <div><dt>Plăți</dt><dd>Facturi și rovinietă</dd></div>
+          </dl>
+        </div>
+
+        <div class="locuri">
+          <div class="loc loc-cafe">
+            <img src="assets/img/cafe.webp" width="1199" height="720" loading="lazy" alt="Interiorul cafenelei: bar lung, scaune înalte și canapele crem lângă un perete cu fotografie Route 66">
+            <h3>Cafe Nar</h3>
+            <p>Cafea, inclusiv la nisip, produse de patiserie și mese la interior.</p>
+          </div>
+          <div class="loc loc-terasa">
+            <img src="assets/img/terasa.webp" width="900" height="968" loading="lazy" alt="Terasa cafenelei, cu mese negre lângă vitrină">
+          </div>
+          <div class="loc loc-magazin">
+            <img src="assets/img/magazin.webp" width="680" height="570" loading="lazy" alt="Rafturile magazinului, cu gustări și apă">
+            <h3>Magazin</h3>
+            <p>Gustări, apă, băuturi reci și produse auto.</p>
+          </div>
+          <div class="loc loc-spalat">
+            <img src="assets/img/spalatorie.webp" width="860" height="430" loading="lazy" alt="Clădirea cu spălătorie self-service și vulcanizare">
+            <h3>Spălătorie și vulcanizare</h3>
+            <p>Boxe self-service, montaj de anvelope și ofertă de anvelope cu montajul inclus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sectiune sectiune-nor" id="proiecte">
+      <div class="lat">
+        <div class="intro">
+          <h2>297 de apartamente în două stațiuni</h2>
+          <p>Al doilea domeniu al firmei este construcția de apartamente. Cele două proiecte Seven Palms sunt în Olimp și Saturn, stațiuni ale municipiului Mangalia.</p>
+        </div>
+        <div class="proiecte">
+          <a class="proiect proiect-olimp" href="seven-palms-olimp.html">
+            <div>
+              <h3>Seven Palms Olimp</h3>
+              <p>132 de apartamente între pădure și mare, la 150 m de plajă.</p>
+              <span class="mergi">Vezi Seven Palms Olimp</span>
+            </div>
+            <img src="assets/img/seven-palms-olimp.svg" width="508" height="534" loading="lazy" alt="Ilustrație cu 132 de ferestre">
+          </a>
+          <a class="proiect proiect-saturn" href="seven-palms-saturn.html">
+            <div>
+              <h3>Seven Palms Saturn</h3>
+              <p>165 de apartamente în centrul stațiunii, la 200 m de plajă.</p>
+              <span class="mergi">Vezi Seven Palms Saturn</span>
+            </div>
+            <img src="assets/img/seven-palms-saturn.svg" width="628" height="534" loading="lazy" alt="Ilustrație cu 165 de ferestre">
+          </a>
+        </div>
+        <p class="legenda">Ilustrațiile au câte o fereastră pentru fiecare apartament. Nu reprezintă fațadele reale.</p>
+      </div>
+    </section>
+
+    <section class="sectiune" id="harta">
+      <div class="lat harta">
+        <div>
+          <h2>Unde ne găsești</h2>
+          <p>Bulevardul 1 Decembrie 1918, nr. 47A, Mangalia, județul Constanța. Stația apare pe hartă ca SOCAR Mangalia.</p>
+          <div class="butoane">
+            <a class="buton buton-inchis" href="https://www.google.com/maps/place/SOCAR+Mangalia/@43.8073171,28.5638725,18.89z/data=!4m6!3m5!1s0x40bb2be77c156a75:0x8aef9f1d6093216c!8m2!3d43.8077316!4d28.5643117!16s%2Fg%2F11zgv3l5df">Deschide în Google Maps</a>
+          </div>
+        </div>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2200!2d28.5643117!3d43.8077316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40bb2be77c156a75%3A0x8aef9f1d6093216c!2sSOCAR%20Mangalia!5e0!3m2!1sro!2sro" title="Harta stației SOCAR Mangalia" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <div class="lat" style="padding-bottom: clamp(3rem, 6vw, 5rem)">
+      <div class="ultima ultima-cadru">
+        <time datetime="2026-07-09">9 iulie 2026</time>
+        <h2>Stația SOCAR din Mangalia s-a deschis</h2>
+        <a href="noutati.html">Citește la Noutăți</a>
+      </div>
+    </div>
   </main>
-  <footer>Demo page, to be replaced with your business details.</footer>
-  <script>
-    document.getElementById('test').addEventListener('click', function () {
-      document.getElementById('result').textContent = 'JavaScript works too.';
-    });
-  </script>
+  <footer class="subsol" id="contact">
+    <div class="lat">
+      <div class="subsol-rand">
+        <div>
+          <p>Număr de contact</p>
+          <a class="telefon" href="tel:+40241838838">0241 838 838</a>
+        </div>
+        <address>
+          Bulevardul 1 Decembrie 1918, nr. 47A<br>
+          905500 Mangalia, jud. Constanța<br>
+          <a href="https://www.google.com/maps/place/SOCAR+Mangalia/@43.8073171,28.5638725,18.89z/data=!4m6!3m5!1s0x40bb2be77c156a75:0x8aef9f1d6093216c!8m2!3d43.8077316!4d28.5643117!16s%2Fg%2F11zgv3l5df">Deschide în Google Maps</a>
+        </address>
+        <ul>
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="seven-palms-olimp.html">Seven Palms Olimp</a></li>
+          <li><a href="seven-palms-saturn.html">Seven Palms Saturn</a></li>
+          <li><a href="noutati.html">Noutăți</a></li>
+        </ul>
+      </div>
+      <p class="juridic">Dia Litoral SRL. Cod unic de înregistrare 28843217. Nr. de ordine în registrul comerțului J2011001654138. Sediu social: Bulevardul 1 Decembrie 1918, nr. 47A, municipiul Mangalia, județul Constanța.</p>
+    </div>
+  </footer>
 </body>
 </html>
